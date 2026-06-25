@@ -20,47 +20,6 @@ My mindset is simple:
 
 ---
 
-## 🧠 What I’m Interested In
-
-- Software Engineering (Frontend + Backend)
-- Backend Development & System Design
-- Artificial Intelligence & Machine Learning (Exploration Stage)
-- Building scalable and production-ready applications
-- Problem solving through code
-- Product thinking and real-world application development
-
----
-
-## 💻 What I’m Currently Working On
-
-- Full-stack web development projects
-- AI-integrated applications using APIs
-- Fitness + technology based systems (personal projects)
-- Improving backend fundamentals and architecture design
-- Building a strong portfolio of real-world applications
-
----
-
-## 🛠️ Tech Stack
-
-- **Languages:** Java, C, C++, JavaScript
-- **Frontend:** Responsive UI development, modern CSS, basic React, PHP
-- **Backend & Data:** MongoDB, PocketBase, REST APIs, SQL
-- **AI Tools:** ChatGPT API, Gemini API, Microsoft Azure, Prompt Engineering
-- **Other Skills:** Problem Solving, UI/UX basics, Project Building
-
----
-
-## 🎯 My Vision
-
-My long-term goal is to become a **well-rounded software engineer** capable of building complete systems—from intelligent AI-powered applications to scalable backend infrastructures.
-
-I aim to work on impactful products that solve real-world problems and can scale to large user bases.
-
-I'm fascinated by large-scale, high-impact products and have worked on industry-leading services as well as apps that have 100M+ installs. I have contributed to major feature launches and automating systems in customer-facing consoles with high traffic.
-
-Outside of work, I'm interested in following the developments of science. I make [art](https://www.gazijarin.com/#art), play video games and make tech-related content (over 1M+ combined followers and counting).
-
 #### Let's connect!
 
 [<img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-%230E76A8.svg?&style=for-the-badge&logo=LinkedIn&logoColor=white" />](https://www.linkedin.com/in/kabir-sood-89087a200/)
