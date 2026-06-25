@@ -24,12 +24,3 @@ My mindset is simple:
 
 [<img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-%230E76A8.svg?&style=for-the-badge&logo=LinkedIn&logoColor=white" />](https://www.linkedin.com/in/kabir-sood-89087a200/)
 
----
-
-## ⚡ Fun Fact
-
-I enjoy blending technology with fitness, productivity, and real-world systems — turning ideas into working products is what excites me the most.
-
----
-
-⭐ _Thanks for visiting my profile. I'm always learning, building, and exploring what’s next in tech._
