@@ -4,7 +4,7 @@ I'm [**Kabir Sood**](https://superb-nougat-ded27d.netlify.app/), a software engi
 
 Welcome to my GitHub profile repository. This is a space where I introduce myself, my interests, my skills, and my journey as a developer exploring software engineering, AI, and modern technology.
 
-I currently studying at [**Thompson Rivers University, Kamloops**](https://tru.ca), where I study Bachalors of Computing Science. Previously, I have also done internship at [**Continental Institute for International Studies**](https://www.ciis.ac.in/), in !st year of my degree where I made a website for the respective Institute.
+I currently studying at [**Thompson Rivers University, Kamloops**](https://tru.ca), where I study Bachalors of Computing Science. Previously, I have also done internship at [**Continental Institute for International Studies**](https://www.ciis.ac.in/), in 1st year of my degree where I made a website for the respective Institute.
 
 ---
 
